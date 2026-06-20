@@ -1,0 +1,46 @@
+personal:
+  first_name: "John"
+  last_name: "Doe"
+  email: "john.doe@example.com"
+  phone: "1234567890"
+  phone_country_code: "+1"
+  linkedin_url: "https://linkedin.com/in/johndoe"
+  github_url: ""
+  portfolio_url: ""
+  address:
+    street: "123 Main St"
+    city: "San Francisco"
+    state: "CA"
+    zip: "94105"
+    country: "United States"
+
+work_authorization:
+  authorized_to_work_in_us: true
+  require_sponsorship: false
+
+resume_path: "resume.pdf"
+
+experience_years: 3
+
+education:
+  degree: "Bachelor's"
+  field: "Computer Science"
+  university: "University of California"
+  graduation_year: 2021
+
+skills:
+  - Python
+  - JavaScript
+  - React
+  - Node.js
+  - SQL
+
+# Default answers for common Workday application questions
+default_answers:
+  salary_expectation: "100000"
+  earliest_start_date: "2 weeks"
+  willing_to_relocate: "No"
+  gender: "Prefer not to say"
+  ethnicity: "Prefer not to say"
+  veteran_status: "I am not a protected veteran"
+  disability_status: "I don't wish to answer"

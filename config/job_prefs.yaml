@@ -1,0 +1,27 @@
+# List of Workday job board URLs to scrape
+# Format: https://<company>.wd<n>.myworkdayjobs.com/en-US/<portal>/jobs
+targets:
+  - name: "Example Corp"
+    url: "https://examplecorp.wd1.myworkdayjobs.com/en-US/ExampleCorp_Careers/jobs"
+  # Add more company Workday portals here
+
+search:
+  keywords:
+    - "Software Engineer"
+    - "Backend Engineer"
+    - "Full Stack Engineer"
+  location: "Remote"
+  # Leave blank to match any location
+  exclude_keywords:
+    - "Senior Staff"
+    - "Principal"
+    - "Manager"
+
+filters:
+  # Minimum match score (0-100) from AI relevance check; set 0 to disable
+  min_relevance_score: 0
+
+limits:
+  max_applications_per_run: 10
+  max_applications_per_day: 30
+  delay_between_applications_sec: 10
